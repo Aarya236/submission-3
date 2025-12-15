@@ -1,0 +1,120 @@
+p {
+            max-width: 900px;
+            margin: 20px auto;
+            font-size: 1.2rem;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+h1 {
+    text-align: center;
+    margin: 40px 0 20px 0;
+    font-weight: 700;
+    color: #333;
+}
+
+/* ===== CAROUSEL ===== */
+.carousel img {
+    height: 450px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+.carousel-item {
+    height: 450px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.carousel {
+    margin-bottom: 50px;
+}
+
+/* Prev/Next Buttons */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1);
+}
+
+/* ===== CARD EQUAL HEIGHT FIX ===== */
+
+/* Apply flex only to card columns */
+.row > div {
+    display: flex;
+}
+
+/* Make the card fill the column */
+.card {
+    flex: 1;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Make content inside stretch evenly */
+.card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Push button to bottom so all cards align */
+.card-body .btn {
+    margin-top: auto;
+}
+
+/* Card hover */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #0056b3;
+}
+
+.card-text {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* ===== BUTTONS ===== */
+.btn-primary {
+    background-color: #0056b3;
+    border: none;
+    padding: 10px 18px;
+}
+
+.btn-primary:hover {
+    background-color: #003d80;
+}
+
+/* ===== ROW SPACING ===== */
+.row {
+    margin: 35px 0;
+}
+
+/* ===== RESPONSIVE CARDS ===== */
+@media (max-width: 768px) {
+    .carousel-item {
+        height: 300px;
+    }
+    .card-title {
+        font-size: 20px;
+    }
+}
+
+
